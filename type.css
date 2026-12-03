@@ -1,3 +1,13 @@
+:root {
+  --h1-font-family: "Sora", sans-serif;
+  --h2-font-family: "Sora", sans-serif;
+  --h3-font-family: "Sora", sans-serif;
+  --h4-font-family: "Sora", sans-serif;
+  --body-font-family: "Sora", sans-serif;
+  --p-font-family: "NTR", sans-serif;
+  --nav-font-family: "Space Mono", monospace;
+  --button-font-family: "Space Mono", monospace;
+}
 .sora-title {
   font-family: "Sora", sans-serif;
   font-optical-sizing: auto;
@@ -33,4 +43,39 @@
   font-family: "NTR", sans-serif;
   font-weight: 400;
   font-style: normal;
+}
+
+h1 {
+  font-family: var(--h1-font-family);
+  font-weight: 800;
+}
+
+h2 {
+  font-family: var(--h2-font-family);
+  font-weight: 700;
+}
+
+h3 {
+  font-family: var(--h3-font-family);
+}
+
+h4 {
+  font-family: var(--h4-font-family);
+}
+
+p {
+  font-family: var(--p-font-family);
+  font-size: 1.2rem;
+}
+
+body {
+  font-family: var(--body-font-family);
+}
+
+nav {
+  font-family: var(--nav-font-family);
+}
+
+button {
+  font-family: var(--button-font-family);
 }
