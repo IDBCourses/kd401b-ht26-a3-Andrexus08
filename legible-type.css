@@ -1,0 +1,81 @@
+:root {
+  --h1-font-family: "Space Mono", sans-serif;
+  --h2-font-family: "Space Mono", sans-serif;
+  --h3-font-family: "Space Mono", monospace;
+  --h4-font-family: "Space Mono", monospace;
+  --body-font-family: "Space Mono", monospace;
+  --p-font-family: "Space Mono", monospace;
+  --nav-font-family: "Space Mono", monospace;
+  --button-font-family: "Space Mono", monospace;
+}
+.sora-title {
+  font-family: "Sora", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.ntr-regular {
+  font-family: "NTR", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  font-family: var(--h1-font-family);
+  font-weight: 800;
+}
+
+h2 {
+  font-family: var(--h2-font-family);
+  font-weight: 700;
+}
+
+h3 {
+  font-family: var(--h3-font-family);
+}
+
+h4 {
+  font-family: var(--h4-font-family);
+}
+
+p {
+  font-family: var(--p-font-family);
+  font-size: 1.2rem;
+}
+
+body {
+  font-family: var(--body-font-family);
+}
+
+nav {
+  font-family: var(--nav-font-family);
+}
+
+button {
+  font-family: var(--button-font-family);
+}
