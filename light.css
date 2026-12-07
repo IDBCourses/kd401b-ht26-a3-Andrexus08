@@ -2,9 +2,11 @@
   --accentGr: rgb(73, 89, 0);
   --primary: rgb(25, 25, 25);
   --accentPu: rgb(99, 0, 156);
-  --buttonHover: rgb(66, 0, 105);
+  --buttonHover: rgb(99, 0, 156);
+  --button: rgb(141, 46, 197);
   --buttonText: rgb(255, 255, 255);
   --neutrals: rgb(199, 199, 199);
+  --neutrals2: rgb(231, 231, 231);
 }
 
 h1,
@@ -15,7 +17,7 @@ h4 {
 }
 
 button {
-  background-color: black;
+  background-color: var(--button);
   color: white;
   border: none;
   padding: 12px 24px;
@@ -72,4 +74,11 @@ nav a.active::after {
   border-left: 4px solid transparent;
   border-right: 4px solid transparent;
   border-bottom: 6px solid var(--accentGr);
+}
+
+form input {
+  background-color: var(--neutrals2);
+}
+form textarea {
+  background-color: var(--neutrals2);
 }
