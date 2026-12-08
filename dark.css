@@ -4,7 +4,8 @@
   --accentGr: rgb(210, 224, 145);
   --primary: rgb(25, 25, 25);
   --accentPu: rgb(182, 110, 224);
-  --buttonHover: rgb(66, 0, 105);
+  --button: rgb(141, 46, 197);
+  --buttonHover: rgb(99, 0, 156);
   --buttonText: rgb(255, 255, 255);
   --neutrals: rgb(141, 141, 141);
 }
@@ -17,7 +18,7 @@ h4 {
 }
 
 button {
-  background-color: var(--accentPu);
+  background-color: var(--button);
   color: white;
   border: none;
   padding: 12px 24px;
