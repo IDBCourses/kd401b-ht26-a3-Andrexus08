@@ -79,3 +79,8 @@ nav {
 button {
   font-family: var(--button-font-family);
 }
+
+.filter legend {
+  font-size: larger;
+  font-weight: 600;
+}

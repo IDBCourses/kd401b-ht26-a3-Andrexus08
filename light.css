@@ -82,3 +82,21 @@ form input {
 form textarea {
   background-color: var(--neutrals2);
 }
+
+.filter label {
+  cursor: pointer;
+  padding: 10px;
+  border: 2px solid;
+  border-color: var(--accentPu);
+  border-radius: 15px;
+}
+
+.filter label:hover {
+  background-color: var(--accentPu);
+  color: var(--buttonText);
+}
+
+.vh:checked + label {
+  background-color: var(--accentPu);
+  color: var(--buttonText);
+}

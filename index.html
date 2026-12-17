@@ -15,6 +15,7 @@
     <link id="palette" rel="stylesheet" href="light.css" />
     <link id="type" rel="stylesheet" href="type.css" />
     <link id="layout" rel="stylesheet" href="forms.css" />
+    <link id="shaping" rel="stylesheet" href="style.css" />
   </head>
 
   <body>
@@ -48,32 +49,113 @@
     <main>
       <!-- Blog Post 1 -->
       <article>
-        <h2>Title of the First Blog Post</h2>
-        <p>
-          <time datetime="2025-11-11">November 11, 2025</time> by Author Name
-        </p>
         <section>
-          <h3>Introduction</h3>
+          <h2>Introduction</h2>
           <p>
             This is the introduction of the first blog post content. It's
             self-contained and makes sense on its own.
           </p>
         </section>
         <section>
-          <h3>Main Content Section</h3>
+          <h2>Main Content Section</h2>
           <p>
             This section contains the main points of the article. You can have
             multiple sections within an article, each with its own heading
             hierarchy.
           </p>
-          <label>Projects</label>
-        </section>
-        <!-- Optional: Comments section -->
-        <section aria-label="Comments">
-          <h4>Comments</h4>
-          <p>Comment 1: Great post!</p>
         </section>
       </article>
+
+      <fieldset class="filter">
+        <legend>Show Projects</legend>
+        <input type="checkbox" id="showAll" value="showAll" class="vh" />
+        <label for="showAll">
+          All projects<svg
+            class="tick"
+            width="16"
+            height="16"
+            viewBox="0 0 8 8"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 0.841163L2.51429 8L0 4.71887L0.644571 3.8777L2.51429 6.31171L7.35543 0L8 0.841163Z"
+            />
+          </svg>
+        </label>
+        <input type="checkbox" id="ux" value="ux" class="vh" />
+        <label for="ux">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 12 12"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.25 5.25C4.25 6.25 5 7 6 7C7 7 7.75 6.25 7.75 5.25C7.75 4.25 7 3.5 6 3.5C5 3.5 4.25 4.25 4.25 5.25ZM6.75 5.25C6.75 5.69 6.44 6 6 6C5.56 6 5.25 5.69 5.25 5.25C5.25 4.81 5.56 4.5 6 4.5C6.44 4.5 6.75 4.81 6.75 5.25Z"
+            />
+            <path
+              d="M10.265 3.575L6.265 1.075C6.105 0.975 5.895 0.975 5.735 1.075L1.735 3.575C1.59 3.665 1.5 3.825 1.5 4V8C1.5 8.17 1.59 8.335 1.735 8.425L5.735 10.925C5.81467 10.9741 5.90641 11.0001 6 11.0001C6.09359 11.0001 6.18533 10.9741 6.265 10.925L10.265 8.425C10.41 8.335 10.5 8.175 10.5 8V4C10.5 3.83 10.41 3.665 10.265 3.575ZM6 9.91L4.45 8.94C4.725 8.66 5.095 8.5 5.5 8.5H6.5C6.9 8.5 7.275 8.66 7.55 8.94L6 9.91ZM9.5 7.72L8.405 8.405C8.17327 8.12368 7.88249 7.89678 7.55327 7.74038C7.22406 7.58398 6.86447 7.50191 6.5 7.5H5.5C4.76 7.5 4.065 7.84 3.595 8.405L2.5 7.72V4.275L6 2.085L9.5 4.275V7.72Z"
+            />
+          </svg>
+          UX<svg
+            class="tick"
+            width="16"
+            height="16"
+            viewBox="0 0 8 8"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 0.841163L2.51429 8L0 4.71887L0.644571 3.8777L2.51429 6.31171L7.35543 0L8 0.841163Z"
+            /></svg
+        ></label>
+
+        <input type="checkbox" id="challenges" value="challenges" class="vh" />
+        <label for="challenges"
+          ><svg
+            width="18"
+            height="18"
+            viewBox="0 0 12 12"
+            fill="none"
+            stroke="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g clip-path="url(#clip0_4086_32)">
+              <path
+                d="M2.5 2C2.5 1.73478 2.60536 1.48043 2.79289 1.29289C2.98043 1.10536 3.23478 1 3.5 1H8.5C8.76522 1 9.01957 1.10536 9.20711 1.29289C9.39464 1.48043 9.5 1.73478 9.5 2V4.5C9.5 5.42826 9.13125 6.3185 8.47487 6.97487C7.8185 7.63125 6.92826 8 6 8C5.07174 8 4.1815 7.63125 3.52513 6.97487C2.86875 6.3185 2.5 5.42826 2.5 4.5V2ZM4.5 11H7.5L6 8.5L4.5 11Z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M2.5 2H2C1.73478 2 1.48043 2.10536 1.29289 2.29289C1.10536 2.48043 1 2.73478 1 3V3.6195C0.999992 3.98299 1.09905 4.33961 1.28651 4.65103C1.47398 4.96245 1.74277 5.21689 2.064 5.387L2.75 5.75M9.5 2H10C10.2652 2 10.5196 2.10536 10.7071 2.29289C10.8946 2.48043 11 2.73478 11 3V3.3185C11 3.77288 10.8762 4.21869 10.6419 4.60798C10.4076 4.99728 10.0716 5.31535 9.67 5.528L9.25 5.75"
+                stroke-linejoin="round"
+              />
+            </g>
+            <defs>
+              <clipPath id="clip0_4086_32">
+                <rect width="12" height="12" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+          Challenges<svg
+            class="tick"
+            width="16"
+            height="16"
+            viewBox="0 0 8 8"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 0.841163L2.51429 8L0 4.71887L0.644571 3.8777L2.51429 6.31171L7.35543 0L8 0.841163Z"
+            ></path>
+          </svg>
+        </label>
+      </fieldset>
 
       <!-- Optional: Sidebar with related content -->
       <aside>

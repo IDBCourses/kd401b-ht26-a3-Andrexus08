@@ -27,6 +27,7 @@ button2.addEventListener("click", function () {
   }
 });
 
+//Error Message for Form
 nameInput.addEventListener("invalid", function () {
   if (nameInput.validity.valueMissing) {
     nameInput.setCustomValidity("Please only use letters");
@@ -45,4 +46,19 @@ emailInput.addEventListener("invalid", function () {
 
 emailInput.addEventListener("input", function () {
   emailInput.setCustomValidity("");
+});
+
+//Filter
+const filter = document.querySelector(".filter");
+const projects = document.querySelectorAll("[data-category]");
+filter.addEventListener("change", function () {
+  const chosen = [];
+  filter.querySelectorAll("input:checked").forEach(function (box) {
+    chosen.push(box.value);
+  });
+  projects.forEach(function (project) {
+    const show =
+      chosen.length === 0 || chosen.includes(project.dataset.category);
+    project.hidden = !show;
+  });
 });

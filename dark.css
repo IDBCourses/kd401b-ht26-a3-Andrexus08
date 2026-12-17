@@ -8,6 +8,7 @@
   --buttonHover: rgb(99, 0, 156);
   --buttonText: rgb(255, 255, 255);
   --neutrals: rgb(141, 141, 141);
+  --neutrals2: rgb(220, 220, 220);
 }
 
 h1,
@@ -76,4 +77,29 @@ nav a.active::after {
   border-left: 4px solid transparent;
   border-right: 4px solid transparent;
   border-bottom: 6px solid var(--accentGr);
+}
+
+form input {
+  background-color: var(--neutrals2);
+}
+form textarea {
+  background-color: var(--neutrals2);
+}
+
+.filter label {
+  cursor: pointer;
+  padding: 10px;
+  border: 2px solid;
+  border-color: var(--accentPu);
+  border-radius: 15px;
+}
+
+.filter label:hover {
+  background-color: var(--accentPu);
+  color: var(--buttonText);
+}
+
+.vh:checked + label {
+  background-color: var(--accentPu);
+  color: var(--buttonText);
 }

@@ -94,3 +94,8 @@ form input {
 form textarea {
   font-family: var(--form-font-family);
 }
+
+.filter legend {
+  font-size: larger;
+  font-weight: 600;
+}
