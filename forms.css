@@ -2,13 +2,13 @@ form {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  align-items: center;
 }
 
 .form-example {
   display: flex;
   flex-direction: column;
-  max-width: 310px;
-  margin-left: 10rem;
+  min-width: 400px;
 }
 
 form input {
