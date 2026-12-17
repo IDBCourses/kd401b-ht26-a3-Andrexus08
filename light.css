@@ -79,8 +79,15 @@ nav a.active::after {
 form input {
   background-color: var(--neutrals2);
 }
+
+form input::placeholder {
+  color: var(--neutrals3);
+}
 form textarea {
   background-color: var(--neutrals2);
+}
+form textarea::placeholder {
+  color: var(--neutrals3);
 }
 
 .filter label {

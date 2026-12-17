@@ -9,6 +9,7 @@
   --buttonText: rgb(255, 255, 255);
   --neutrals: rgb(141, 141, 141);
   --neutrals2: rgb(220, 220, 220);
+  --neutrals3: rgb(94, 94, 94);
 }
 
 h1,
@@ -82,8 +83,15 @@ nav a.active::after {
 form input {
   background-color: var(--neutrals2);
 }
+
+form input::placeholder {
+  color: var(--neutrals3);
+}
 form textarea {
   background-color: var(--neutrals2);
+}
+form textarea::placeholder {
+  color: var(--neutrals3);
 }
 
 .filter label {
